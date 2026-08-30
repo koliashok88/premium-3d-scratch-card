@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SS Mobile Scratch Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <div class="shop-name">SS MOBILE</div>
+
+    <section class="card" id="card">
+      <div class="shine"></div>
+      <div class="top-row">
+        <span class="badge" id="cardType">DIAMOND</span>
+        <span class="gift">🎁</span>
+      </div>
+
+      <div class="title">SCRATCH & WIN</div>
+      <div class="subtitle">तुमच्यासाठी खास Surprise Gift</div>
+
+      <div class="scratch-wrap">
+        <div class="prize" id="prize">
+          <div class="celebrate">🎉</div>
+          <div>CONGRATULATIONS!</div>
+          <strong id="prizeText">Special Surprise Gift</strong>
+        </div>
+        <canvas id="scratchCanvas"></canvas>
+      </div>
+
+      <div class="hint">👆 बोटाने Scratch करा</div>
+      <button id="redeemBtn" disabled>🔒 REDEEM</button>
+      <div class="validity">Valid for 30 days</div>
+    </section>
+
+    <div class="footer">Thank you for shopping with SS Mobile ❤️</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
